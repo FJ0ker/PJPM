@@ -1,0 +1,39 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use App\Models\Berita;
+use App\Models\Buletin;
+use App\Models\Gallery;
+
+class BasicController extends Controller
+{
+    public function bulletin()
+    {
+        $buletins = Buletin::orderBy('date_created', 'desc')->get();
+
+        return view('news.bulletin', compact('buletins'));
+    }
+
+    public function berita()
+    {
+        $beritas = Berita::orderBy('created_at', 'desc')->get();
+
+        return view('news.latest-news', compact('beritas'));
+    }
+
+    public function detailBerita($id)
+    {
+        $berita = Berita::findOrFail($id);
+
+        return view('news.berita-detail', compact('berita'));
+    }
+
+    public function galleries()
+    {
+        $galleries = Gallery::orderBy('created_at', 'desc')->get();
+
+        return view('gallery', compact('galleries'));
+    }
+}

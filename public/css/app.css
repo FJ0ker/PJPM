@@ -1,0 +1,151 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    width: 100%;
+}
+
+.navbar {
+    height: 80px;              /* YOUR navbar height */
+    display: flex;
+    align-items: flex-end;       /* vertical centering */
+    justify-content: space-between;
+    max-width: 80%;
+    margin: 0 auto; 
+    box-sizing: border-box;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.logo img {
+    max-height: 85%;           /* key line */
+    width: auto;
+    object-fit: contain;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    position: relative;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links li a {
+    color: #000000;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    display: block;
+}
+
+.nav-links li a:hover {
+    background-color: #2563eb;
+    border-radius: 4px;
+}
+
+/* Submenu */
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%; /* directly below the parent */
+    left: 0;
+    background-color: #1f2937;
+    list-style: none;
+    padding: 0;
+    min-width: 180px;
+    border-radius: 4px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+.submenu li a {
+    padding: 0.5rem 1rem;
+    color: #fff;
+}
+
+.submenu li a:hover {
+    background-color: #2563eb;
+}
+
+/* Show submenu on hover */
+.has-submenu:hover .submenu {
+    display: block;
+}
+
+/* Hero section */
+.hero {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-animation {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* ensures it fills the section */
+}
+
+/* Services section */
+.services {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.services h2 {
+    margin-bottom: 2rem;
+}
+
+.service-cards {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 250px;
+}
+
+/* Footer */
+footer {
+    background-color: #2020ad;
+    color: #fff;
+    text-align: center;
+    padding-top: 1rem;
+}
+
+footer p {
+    padding: 10px;
+    background-color: #fff;
+    color: #000000;
+    font-weight: 700;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .service-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
