@@ -1,9 +1,10 @@
 <?php
 
-namespace App\Filament\Resources\BeritaResource\Pages;
+namespace App\Filament\Resources\Beritas\Pages;
 
-use App\Filament\Resources\BeritaResource;
-use Filament\Actions;
+use App\Filament\Resources\Beritas\BeritaResource;
+use Filament\Actions\DeleteAction;
+use Filament\Actions\ViewAction;
 use Filament\Resources\Pages\EditRecord;
 
 class EditBerita extends EditRecord
@@ -13,7 +14,8 @@ class EditBerita extends EditRecord
     protected function getHeaderActions(): array
     {
         return [
-            Actions\DeleteAction::make(),
+            ViewAction::make(),
+            DeleteAction::make(),
         ];
     }
 }

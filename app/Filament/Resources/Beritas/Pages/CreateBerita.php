@@ -1,9 +1,8 @@
 <?php
 
-namespace App\Filament\Resources\BeritaResource\Pages;
+namespace App\Filament\Resources\Beritas\Pages;
 
-use App\Filament\Resources\BeritaResource;
-use Filament\Actions;
+use App\Filament\Resources\Beritas\BeritaResource;
 use Filament\Resources\Pages\CreateRecord;
 
 class CreateBerita extends CreateRecord

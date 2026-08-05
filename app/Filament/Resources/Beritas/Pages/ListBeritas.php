@@ -1,9 +1,9 @@
 <?php
 
-namespace App\Filament\Resources\BeritaResource\Pages;
+namespace App\Filament\Resources\Beritas\Pages;
 
-use App\Filament\Resources\BeritaResource;
-use Filament\Actions;
+use App\Filament\Resources\Beritas\BeritaResource;
+use Filament\Actions\CreateAction;
 use Filament\Resources\Pages\ListRecords;
 
 class ListBeritas extends ListRecords
@@ -13,7 +13,7 @@ class ListBeritas extends ListRecords
     protected function getHeaderActions(): array
     {
         return [
-            Actions\CreateAction::make(),
+            CreateAction::make(),
         ];
     }
 }
