@@ -11,6 +11,16 @@
 
     <script src="https://cdn.tailwindcss.com"></script>
     
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YNMSZZNZ6D"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-YNMSZZNZ6D');
+    </script>
+
     <!-- Configuring Tailwind Theme and Custom Styles -->
     <script>
         tailwind.config = {
@@ -53,17 +63,9 @@
                 <!-- Logo & Brand -->
                 <div class="flex items-center">
                     <a href="{{ url('/') }}" class="flex items-center gap-3 group">
-                        <div class="w-12 h-12 bg-pjpm-600 text-white rounded-full flex items-center justify-center font-bold text-xl shadow-lg group-hover:scale-105 transition-transform">
-                            PJPM
-                        </div>
-                        <div class="flex flex-col">
-                            <span class="font-bold text-lg text-pjpm-900 leading-tight hidden sm:block">
-                                Persatuan Juruterapi
-                            </span>
-                            <span class="font-bold text-lg text-pjpm-900 leading-tight hidden sm:block">
-                                Pergigian Malaysia
-                            </span>
-                        </div>
+                        <img src="{{ asset('storage/asset/Logo-PJPM.svg') }}"
+                        alt="Logo PJPM"
+                        class="w-30 h-12">
                     </a>
                 </div>
 
@@ -137,10 +139,14 @@
         <!-- Sidebar Header -->
         <div class="p-5 flex justify-between items-center border-b border-gray-100 bg-gray-50">
             <div class="flex items-center gap-3">
-                <div class="w-8 h-8 bg-pjpm-600 text-white rounded-full flex items-center justify-center font-bold text-xs">
-                    PJPM
+                <!-- Logo & Brand -->
+                <div class="flex items-center">
+                    <a href="{{ url('/') }}" class="flex items-center gap-3 group">
+                        <img src="{{ asset('storage/asset/Logo-PJPM.svg') }}"
+                        alt="Logo PJPM"
+                        class="w-30 h-12">
+                    </a>
                 </div>
-                <span class="font-bold text-lg text-pjpm-900">Menu Navigasi</span>
             </div>
             <button id="mobile-menu-close" class="text-gray-400 hover:text-red-500 hover:bg-red-50 rounded-full p-2 transition-colors focus:outline-none">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -210,10 +216,9 @@
                 <!-- About Column -->
                 <div class="lg:pr-8">
                     <div class="flex items-center gap-3 mb-6">
-                        <div class="w-12 h-12 bg-white text-pjpm-900 rounded-xl flex items-center justify-center font-black text-xl shadow-lg">
-                            PJPM
-                        </div>
-                        <span class="font-bold text-2xl tracking-tight">PJPM</span>
+                        <img src="{{ asset('storage/asset/Logo-PJPM-White.svg') }}"
+                        alt="Logo PJPM"
+                        class="w-30 h-12">
                     </div>
                     <p class="text-blue-100 text-sm leading-relaxed mb-6 font-light">
                         Juruterapi Pergigian adalah personel 'front-line' pergigian yang memainkan peranan penting dalam perkhidmatan kesihatan pergigian kepada kumpulan sasar umur 18 tahun ke bawah.
@@ -269,6 +274,15 @@
                         <li><a href="{{ url('buletin') }}" class="flex items-center hover:text-white hover:translate-x-2 transition-transform"><svg class="w-3 h-3 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path></svg> Buletin</a></li>
                         <li><a href="{{ url('hubungi-kami') }}" class="flex items-center hover:text-white hover:translate-x-2 transition-transform"><svg class="w-3 h-3 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path></svg> Hubungi Kami</a></li>
                     </ul>
+                    <div class="mt-8 pt-6 border-t border-gray-700/50">
+                        <h4 class="text-sm font-bold text-gray-400 mb-2 uppercase tracking-wider">Pelawat</h4>
+                        <div class="flex items-center space-x-2 text-pjpm-400 font-mono bg-gray-800/50 inline-flex px-4 py-2 rounded-lg border border-gray-700">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                            <span class="text-xl font-bold tracking-widest">
+                                {{ number_format(($totalVisitors ?? 0) + 8000) }}
+                            </span>
+                        </div>
+                    </div>
                 </div>
             </div>
 

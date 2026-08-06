@@ -2,29 +2,18 @@
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class OrganizationPerson extends Model
 {
+    use HasFactory;
+
     protected $fillable = [
         'name',
         'position',
-        'photo',
-        'parent_id',
-        'order',
-        'is_active'
+        'image',
+        'tier',
+        'sort_order',
     ];
-
-    public function parent()
-    {
-        return $this->belongsTo(self::class, 'parent_id');
-    }
-
-    public function children()
-    {
-        return $this->hasMany(self::class, 'parent_id')
-            ->where('is_active', true)
-            ->orderBy('order');
-    }
 }
-

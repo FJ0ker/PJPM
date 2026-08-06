@@ -12,30 +12,8 @@
         </svg>
     </div>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-        <span class="text-pjpm-200 font-semibold tracking-wider uppercase text-sm mb-2 block">Media</span>
-        <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">Galeri Foto</h1>
-    </div>
-</div>
-
-<!-- Breadcrumbs -->
-<div class="bg-gray-100 border-b border-gray-200 py-3">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <nav class="flex text-sm font-medium text-gray-500" aria-label="Breadcrumb">
-            <ol class="inline-flex items-center space-x-1 md:space-x-3">
-                <li class="inline-flex items-center">
-                    <a href="{{ url('/') }}" class="hover:text-pjpm-600 transition-colors">
-                        <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"></path></svg>
-                        Laman Utama
-                    </a>
-                </li>
-                <li aria-current="page">
-                    <div class="flex items-center">
-                        <svg class="w-5 h-5 text-gray-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path></svg>
-                        <span class="ml-1 md:ml-2 text-pjpm-600 font-semibold">Galeri</span>
-                    </div>
-                </li>
-            </ol>
-        </nav>
+        <span class="text-pjpm-200 font-semibold tracking-wider text-white uppercase text-sm mb-2 block">Media</span>
+        <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">Galeri Keahlian</h1>
     </div>
 </div>
 
@@ -43,98 +21,50 @@
 <div class="py-16 bg-white min-h-[50vh]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="text-center max-w-3xl mx-auto mb-12">
-            <h2 class="text-3xl font-bold text-gray-900 mb-4">Aktiviti & Memori PJPM</h2>
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Galeri Aktiviti & Program</h2>
             <div class="w-24 h-1.5 bg-pjpm-500 rounded-full mx-auto mb-6"></div>
-            <p class="text-lg text-gray-600 leading-relaxed">
-                Koleksi gambar merangkumi pelbagai program, persidangan, dan aktiviti yang melibatkan ahli-ahli Persatuan Juruterapi Pergigian Malaysia di seluruh negara.
+            <p class="text-lg text-gray-600">
+                Kompilasi gambar dan memori sepanjang aktiviti dan program yang dianjurkan oleh PJPM.
             </p>
         </div>
 
-        <!-- Filter/Categories (Optional for future use) -->
-        <div class="flex flex-wrap justify-center gap-3 mb-12">
-            <button class="px-6 py-2 rounded-full bg-pjpm-600 text-white font-medium text-sm shadow-sm hover:bg-pjpm-700 transition-colors">Semua Foto</button>
-            <button class="px-6 py-2 rounded-full bg-gray-100 text-gray-700 font-medium text-sm hover:bg-gray-200 transition-colors">Persidangan</button>
-            <button class="px-6 py-2 rounded-full bg-gray-100 text-gray-700 font-medium text-sm hover:bg-gray-200 transition-colors">Aktiviti Sosial</button>
-            <button class="px-6 py-2 rounded-full bg-gray-100 text-gray-700 font-medium text-sm hover:bg-gray-200 transition-colors">Mesyuarat</button>
-        </div>
-
-        <!-- Gallery Grid -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Dynamic Gallery Grid -->
+        @php
+            $directory = storage_path('app/public/gallery');
+            $images = [];
             
-            <!-- Gallery Item 1 -->
-            <div class="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 aspect-[4/3] bg-gray-100">
-                <img src="https://placehold.co/800x600/e0e7ff/1e3a8a?text=Persidangan+1" alt="Galeri Foto 1" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
-                <!-- Overlay -->
-                <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                    <h3 class="text-white font-bold text-lg leading-tight mb-1">Persidangan Tahunan</h3>
-                    <p class="text-gray-300 text-sm">2025</p>
-                </div>
-            </div>
+            if (\Illuminate\Support\Facades\File::exists($directory)) {
+                $files = \Illuminate\Support\Facades\File::files($directory);
+                foreach ($files as $file) {
+                    if (in_array(strtolower($file->getExtension()), ['jpg', 'jpeg', 'png', 'gif', 'webp'])) {
+                        $images[] = 'storage/gallery/' . $file->getFilename();
+                    }
+                }
+            }
+        @endphp
 
-            <!-- Gallery Item 2 -->
-            <div class="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 aspect-[4/3] bg-gray-100">
-                <img src="https://placehold.co/800x600/e0e7ff/1e3a8a?text=Aktiviti+2" alt="Galeri Foto 2" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
-                <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                    <h3 class="text-white font-bold text-lg leading-tight mb-1">Program Kesedaran Kesihatan</h3>
-                    <p class="text-gray-300 text-sm">Kuala Lumpur</p>
-                </div>
+        @if(count($images) > 0)
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+                @foreach($images as $index => $image)
+                    <div class="group relative aspect-square overflow-hidden rounded-2xl bg-gray-100 cursor-pointer shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-200">
+                        <img src="{{ asset($image) }}" alt="Galeri {{ $index + 1 }}" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+                            <span class="text-white font-medium text-sm">Lihat Gambar</span>
+                        </div>
+                    </div>
+                @endforeach
             </div>
-
-            <!-- Gallery Item 3 -->
-            <div class="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 aspect-[4/3] bg-gray-100">
-                <img src="https://placehold.co/800x600/e0e7ff/1e3a8a?text=Mesyuarat+3" alt="Galeri Foto 3" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
-                <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                    <h3 class="text-white font-bold text-lg leading-tight mb-1">Mesyuarat Agung Tahunan</h3>
-                    <p class="text-gray-300 text-sm">Putrajaya</p>
+        @else
+            <!-- Placeholder if empty -->
+            <div class="bg-gray-50 rounded-2xl border border-gray-100 p-12 text-center max-w-3xl mx-auto mt-12 shadow-sm">
+                <div class="w-20 h-20 bg-white shadow-sm rounded-full flex items-center justify-center mx-auto mb-6 text-pjpm-400">
+                    <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
                 </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Galeri Kosong</h3>
+                <p class="text-gray-500">Gambar aktiviti akan dimuat naik dari masa ke semasa ke ruang galeri ini.</p>
             </div>
-            
-            <!-- Gallery Item 4 -->
-            <div class="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 aspect-[4/3] bg-gray-100">
-                <img src="https://placehold.co/800x600/e0e7ff/1e3a8a?text=Lawatan+4" alt="Galeri Foto 4" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
-                <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                    <h3 class="text-white font-bold text-lg leading-tight mb-1">Lawatan Sambil Belajar</h3>
-                    <p class="text-gray-300 text-sm">Melaka</p>
-                </div>
-            </div>
-
-            <!-- Gallery Item 5 -->
-            <div class="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 aspect-[4/3] bg-gray-100">
-                <img src="https://placehold.co/800x600/e0e7ff/1e3a8a?text=Kursus+5" alt="Galeri Foto 5" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
-                <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                    <h3 class="text-white font-bold text-lg leading-tight mb-1">Kursus Peningkatan Kemahiran</h3>
-                    <p class="text-gray-300 text-sm">Johor Bahru</p>
-                </div>
-            </div>
-
-            <!-- Gallery Item 6 -->
-            <div class="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 aspect-[4/3] bg-gray-100">
-                <img src="https://placehold.co/800x600/e0e7ff/1e3a8a?text=Aktiviti+6" alt="Galeri Foto 6" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
-                <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                    <h3 class="text-white font-bold text-lg leading-tight mb-1">Sukaneka Ahli PJPM</h3>
-                    <p class="text-gray-300 text-sm">Selangor</p>
-                </div>
-            </div>
-
-        </div>
-        
-        <!-- Pagination Placeholder -->
-        <div class="mt-16 flex justify-center">
-            <nav class="relative z-0 inline-flex rounded-md shadow-sm -space-x-px" aria-label="Pagination">
-                <a href="#" class="relative inline-flex items-center px-2 py-2 rounded-l-md border border-gray-300 bg-white text-sm font-medium text-gray-500 hover:bg-gray-50">
-                    <span class="sr-only">Previous</span>
-                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" clip-rule="evenodd" /></svg>
-                </a>
-                <a href="#" aria-current="page" class="z-10 bg-pjpm-50 border-pjpm-500 text-pjpm-600 relative inline-flex items-center px-4 py-2 border text-sm font-medium">1</a>
-                <a href="#" class="bg-white border-gray-300 text-gray-500 hover:bg-gray-50 relative inline-flex items-center px-4 py-2 border text-sm font-medium">2</a>
-                <a href="#" class="bg-white border-gray-300 text-gray-500 hover:bg-gray-50 relative inline-flex items-center px-4 py-2 border text-sm font-medium">3</a>
-                <a href="#" class="relative inline-flex items-center px-2 py-2 rounded-r-md border border-gray-300 bg-white text-sm font-medium text-gray-500 hover:bg-gray-50">
-                    <span class="sr-only">Next</span>
-                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd" /></svg>
-                </a>
-            </nav>
-        </div>
+        @endif
 
     </div>
 </div>

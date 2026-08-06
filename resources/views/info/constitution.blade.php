@@ -12,36 +12,8 @@
         </svg>
     </div>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-        <span class="text-pjpm-200 font-semibold tracking-wider uppercase text-sm mb-2 block">Mengenai Kami</span>
+        <span class="text-pjpm-200 font-semibold tracking-wider text-white uppercase text-sm mb-2 block">Mengenai Kami</span>
         <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">Perlembagaan Persatuan</h1>
-    </div>
-</div>
-
-<!-- Breadcrumbs -->
-<div class="bg-gray-100 border-b border-gray-200 py-3">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <nav class="flex text-sm font-medium text-gray-500" aria-label="Breadcrumb">
-            <ol class="inline-flex items-center space-x-1 md:space-x-3">
-                <li class="inline-flex items-center">
-                    <a href="{{ url('/') }}" class="hover:text-pjpm-600 transition-colors">
-                        <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"></path></svg>
-                        Laman Utama
-                    </a>
-                </li>
-                <li>
-                    <div class="flex items-center">
-                        <svg class="w-5 h-5 text-gray-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path></svg>
-                        <span class="ml-1 md:ml-2">Mengenai Kami</span>
-                    </div>
-                </li>
-                <li aria-current="page">
-                    <div class="flex items-center">
-                        <svg class="w-5 h-5 text-gray-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path></svg>
-                        <span class="ml-1 md:ml-2 text-pjpm-600 font-semibold">Perlembagaan Persatuan</span>
-                    </div>
-                </li>
-            </ol>
-        </nav>
     </div>
 </div>
 
@@ -56,14 +28,34 @@
             </div>
             
             <div class="prose prose-lg text-gray-700 max-w-none leading-relaxed">
-                <p class="text-xl font-medium border-l-4 border-pjpm-200 pl-6 py-2 bg-pjpm-50 rounded-r-lg">
+                <p class="text-xl font-medium border-l-4 border-pjpm-200 pl-6 py-2 bg-pjpm-50 rounded-r-lg mb-10">
                     Juruterapi Pergigian adalah personel 'front-line' pergigian yang memainkan peranan penting dalam perkhidmatan kesihatan pergigian kepada kumpulan sasar umur 18 tahun ke bawah.
                 </p>
                 
-                <div class="mt-12 p-6 bg-gray-50 rounded-xl border border-gray-100 text-center">
-                    <svg class="w-12 h-12 text-gray-400 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-                    <p class="text-gray-500 font-medium">Dokumen penuh Perlembagaan Persatuan sedang dikemaskini dan akan dimuat naik ke laman ini kelak.</p>
+                <!-- PDF Download/View Section -->
+                <div class="mt-8 p-8 bg-gray-50 rounded-2xl border border-gray-100 text-center flex flex-col items-center">
+                    <div class="w-20 h-20 bg-white rounded-full shadow-sm flex items-center justify-center mb-6">
+                        <svg class="w-10 h-10 text-pjpm-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Buku Undang-Undang Persatuan</h3>
+                    <p class="text-gray-600 mb-8 max-w-lg">
+                        Sila muat turun atau lihat dokumen penuh Perlembagaan Persatuan Juruterapi Pergigian Malaysia (PJPM) melalui pautan di bawah.
+                    </p>
+                    
+                    <a href="{{ asset('storage/asset/BUKU-UNDANG-UNDANG-PERSATUAN-JP.pdf') }}" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-white bg-pjpm-600 rounded-full hover:bg-pjpm-700 transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1 group">
+                        <svg class="w-5 h-5 mr-2 transform group-hover:-translate-y-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                        </svg>
+                        Lihat / Muat Turun PDF
+                    </a>
                 </div>
+                
             </div>
         </div>
 

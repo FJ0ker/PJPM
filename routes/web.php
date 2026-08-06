@@ -5,7 +5,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\BasicController;
 
 // Homepage
-Route::get('/', function () { return view('home'); });
+Route::get('/', [BasicController::class, 'homepage']);
 
 // Organization Information
 

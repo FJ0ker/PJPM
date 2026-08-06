@@ -9,6 +9,15 @@ use App\Models\Gallery;
 
 class BasicController extends Controller
 {
+    public function homepage()
+    {
+        $beritas = Berita::latest()
+                    ->limit(3)
+                    ->get();
+
+        return view('home', compact('beritas'));
+    }
+
     public function bulletin()
     {
         $buletins = Buletin::orderBy('date_created', 'desc')->get();
