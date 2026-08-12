@@ -20,7 +20,7 @@ class BuletinResource extends Resource
 {
     protected static ?string $model = Buletin::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedDocumentText ;
 
     protected static ?string $recordTitleAttribute = 'name';
 

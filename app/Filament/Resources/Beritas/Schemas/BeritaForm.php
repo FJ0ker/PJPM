@@ -24,6 +24,7 @@ class BeritaForm
                     ->label('Galeri Imej (Boleh Disusun)')
                     ->multiple()
                     ->reorderable()
+                    ->appendFiles()
                     ->disk('public')
                     ->directory('berita/temp') // <-- Let Filament store them here safely first
                     ->formatStateUsing(fn ($state) => $state)
