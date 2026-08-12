@@ -24,7 +24,7 @@ Route::get('/', [BasicController::class, 'homepage']);
 // News
 
     // President Page
-    Route::get('/laman-presiden', function () { return view('news.president-page'); });
+    Route::get('/laman-presiden', [BasicController::class, 'lamanPresiden']);
 
     // Latest News
     Route::get('/berita-terkini', [BasicController::class, 'berita']);

@@ -13,7 +13,9 @@ class BuletinInfolist
         return $schema
             ->components([
                 TextEntry::make('name'),
-                ImageEntry::make('image'),
+                ImageEntry::make('image')
+                    ->placeholder('-')
+                    ->disk('public'),
                 TextEntry::make('link')
                     ->placeholder('-'),
                 TextEntry::make('date_created')

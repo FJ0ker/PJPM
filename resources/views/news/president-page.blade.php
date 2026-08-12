@@ -28,7 +28,7 @@
                 <div class="md:w-1/3 bg-gray-50 p-8 md:p-12 flex flex-col items-center justify-center border-b md:border-b-0 md:border-r border-gray-100">
                     <div class="relative w-48 h-48 mb-6 group">
                         <div class="absolute inset-0 bg-pjpm-200 rounded-full transform group-hover:scale-105 transition-transform duration-300"></div>
-                        <img src="https://placehold.co/400x400/2563eb/ffffff?text=Fatimah+Rahman" alt="Fatimah Rahman - Presiden PJPM" class="relative z-10 w-48 h-48 object-cover rounded-full border-4 border-white shadow-lg">
+                        <img src="{{ asset('storage/' . $president->image) }}" alt="Presiden PJPM" class="relative z-10 w-48 h-48 object-cover rounded-full border-4 border-white shadow-lg">
                     </div>
                     
                     <div class="text-center">
@@ -50,19 +50,22 @@
                             Selamat datang ke Laman web rasmi Persatuan Juruterapi Pergigian Malaysia.
                         </p>
                         
-                        <p>
-                            Alhamdulillah, PJPM mengorak langkah setapak lagi dengan laman web rasmi baharu dan ini adalah sebahagian daripada evolusi berterusan PJPM. Adalah diharapkan melalui laman web ini, dapat menawarkan platform yang lebih mantap dan mampu menjadi wadah aspirasi dalam perkongsian ilmu dan maklumat yang bermanfaat agar selari dengan objektif penubuhan PJPM.
+                        <p class="text-justify">
+                            Alhamdulillah, PJPM mengorak langkah setapak lagi dengan laman web rasmi baharu dan ini adalah sebahagian
+                            daripada evolusi berterusan PJPM. Adalah diharapkan melalui laman web ini, dapat menawarkan platform yang
+                            lebih mantap dan mampu menjadi wadah aspirasi dalam perkongsian ilmu dan maklumat yang bermanfaat agar selari
+                            dengan objektif penubuhan PJPM.
                         </p>
                         
-                        <p>
+                        <p class="text-justify">
                             Fokus penubuhan PJPM adalah sebagai penggerak, mengerat dan mengukuhkan hubungan muhibah sesama ahli melalui kerjasama dan persefahaman disamping menjaga kebajikan, serta kesejahteraan ahli. Selain itu melalui Persatuan ini adalah diharap dapat memperkasa dan memartabatkan profesionalisme ahli dalam bidang kesihatan pergigian.
                         </p>
                         
-                        <p>
+                        <p class="text-justify">
                             Selaku Presiden PJPM, saya bersyukur diberi kepercayaan untuk menerajui persatuan ini dengan dibantu oleh barisan jawatankuasa yang proaktif dan komited dalam merancang dan melaksanakan program yang mampan dan berimpak positif yang menjadi pemangkin untuk memperkasakan ahli. Saya juga menyeru kepada semua agar bersama-sama berganding bahu bekerjasama dan menyumbang tenaga, idea serta kepakaran masing-masing untuk manfaat semua. Sesungguhnya kita semua memerlukan semangat yang jitu dan usaha yang gigih tanpa jemu dari segenap sudut kearah transformasi diri yang lebih positif.
                         </p>
                         
-                        <p>
+                        <p class="text-justify">
                             Akhir kata, saya ingin merakamkan setinggi-tinggi penghargaan kepada semua ahli jawatankuasa atas penglibatan dan usaha gigih yang telah dicurahkan. Tidak ketinggalan ucapan terima kasih kepada semua mantan Presiden terdahulu yang telah membina landasan yang kukuh buat kami, Semoga kita terus bergerak maju kehadapan dalam mencapai misi dan visi PJPM. Harapan saya, semoga PJPM ini akan terus kekal relevan dengan keperluan semasa dan masa hadapan.
                         </p>
                         

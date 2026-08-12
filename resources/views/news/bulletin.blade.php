@@ -42,7 +42,7 @@
                         
                         <div class="w-full h-full bg-white shadow-md border border-gray-200 p-2 flex flex-col items-center justify-center relative overflow-hidden group-hover:shadow-lg transition-shadow">
                             <img
-                                src="{{ asset('storage/buletin/' . $buletin->image) }}"
+                                src="{{ asset('storage/' . $buletin->image) }}"
                                 alt="{{ $buletin->name }}"
                                 class="relative object-cover mb-4"
                             />

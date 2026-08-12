@@ -12,13 +12,13 @@
     <script src="https://cdn.tailwindcss.com"></script>
     
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YNMSZZNZ6D"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-X2F32TPTZM"></script>
     <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-YNMSZZNZ6D');
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-X2F32TPTZM');
     </script>
 
     <!-- Configuring Tailwind Theme and Custom Styles -->
@@ -218,10 +218,11 @@
                     <div class="flex items-center gap-3 mb-6">
                         <img src="{{ asset('storage/asset/Logo-PJPM-White.svg') }}"
                         alt="Logo PJPM"
-                        class="w-30 h-12">
+                        class="w-30 h-30">
                     </div>
-                    <p class="text-blue-100 text-sm leading-relaxed mb-6 font-light">
-                        Juruterapi Pergigian adalah personel 'front-line' pergigian yang memainkan peranan penting dalam perkhidmatan kesihatan pergigian kepada kumpulan sasar umur 18 tahun ke bawah.
+                    <p class="text-blue-100 text-sm leading-relaxed mb-6 font-light text-justify">
+                        Juruterapi Pergigian adalah personel 'front-line' pergigian yang memainkan peranan penting
+                        dalam perkhidmatan kesihatan pergigian kepada kumpulan sasar umur 18 tahun ke bawah.
                     </p>
                 </div>
 

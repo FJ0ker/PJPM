@@ -18,7 +18,7 @@ class BeritasTable
                 TextColumn::make('title')
                     ->searchable(),
                 TextColumn::make('thumbnail')
-                    ->searchable(),
+                    ->toggleable(isToggledHiddenByDefault: true),
                 TextColumn::make('created_at')
                     ->dateTime()
                     ->sortable()

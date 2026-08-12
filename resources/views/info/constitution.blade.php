@@ -28,7 +28,7 @@
             </div>
             
             <div class="prose prose-lg text-gray-700 max-w-none leading-relaxed">
-                <p class="text-xl font-medium border-l-4 border-pjpm-200 pl-6 py-2 bg-pjpm-50 rounded-r-lg mb-10">
+                <p class="text-xl font-medium border-l-4 border-pjpm-200 pl-6 py-2 bg-pjpm-50 rounded-r-lg mb-10 ">
                     Juruterapi Pergigian adalah personel 'front-line' pergigian yang memainkan peranan penting dalam perkhidmatan kesihatan pergigian kepada kumpulan sasar umur 18 tahun ke bawah.
                 </p>
                 

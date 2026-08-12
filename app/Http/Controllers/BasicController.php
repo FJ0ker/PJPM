@@ -6,6 +6,7 @@ use Illuminate\Http\Request;
 use App\Models\Berita;
 use App\Models\Buletin;
 use App\Models\Gallery;
+use App\Models\OrganizationPerson;
 
 class BasicController extends Controller
 {
@@ -16,6 +17,13 @@ class BasicController extends Controller
                     ->get();
 
         return view('home', compact('beritas'));
+    }
+
+    public function lamanPresiden()
+    {
+        $president = OrganizationPerson::where('position', 'Presiden')->first();
+
+        return view('news.president-page', compact('president'));
     }
 
     public function bulletin()

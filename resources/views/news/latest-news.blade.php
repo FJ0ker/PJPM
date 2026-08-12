@@ -41,10 +41,10 @@
                             <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
                             {{ $berita->created_at->format('Y-m-d') }}
                         </div>
-                        <img src="{{ asset('storage/berita/thumbnails/' . $berita->thumbnail) }}" alt="{{ $berita->title }}" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        <img src="{{ asset('storage/' . $berita->thumbnail) }}" alt="{{ $berita->title }}" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
                     </div>
                     <div class="p-6 flex-grow flex flex-col">
-                        <h3 class="text-xl font-bold text-gray-900 mb-4 leading-tight group-hover:text-pjpm-600 transition-colors">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4 leading-tight group-hover:text-pjpm-600 transition-colors text-justify">
                             <a href="{{ url('berita/' . $berita->id) }}" class="focus:outline-none">
                                 <span class="absolute inset-0 z-10" aria-hidden="true"></span>
                                 {{ $berita->title }}

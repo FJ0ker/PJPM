@@ -48,7 +48,7 @@
                 <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-lg hover:shadow-xl transition-shadow w-full max-w-sm text-center group">
                     <div class="relative w-32 h-32 mx-auto mb-6">
                         <div class="absolute inset-0 bg-pjpm-100 rounded-full transform group-hover:scale-110 transition-transform duration-300"></div>
-                        <img src="{{ $person->image ? asset('storage/org/' . $person->image) : 'https://placehold.co/200x200/2563eb/ffffff?text=' . urlencode(strtoupper(substr($person->name, 0, 2))) }}" alt="{{ $person->name }}" class="relative z-10 w-32 h-32 object-cover rounded-full border-4 border-white shadow-md">
+                        <img src="{{ $person->image ? asset('storage/' . $person->image) : 'https://placehold.co/200x200/2563eb/ffffff?text=' . urlencode(strtoupper(substr($person->name, 0, 2))) }}" alt="{{ $person->name }}" class="relative z-10 w-32 h-32 object-cover rounded-full border-4 border-white shadow-md">
                     </div>
                     <h4 class="text-xl font-bold text-gray-900 mb-1">{{ $person->name }}</h4>
                     <p class="text-pjpm-600 font-semibold mb-3">{{ $person->position }}</p>
@@ -65,7 +65,7 @@
                 <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-lg hover:shadow-xl transition-shadow w-full max-w-sm text-center group">
                     <div class="relative w-28 h-28 mx-auto mb-6">
                         <div class="absolute inset-0 bg-pjpm-100 rounded-full transform group-hover:scale-110 transition-transform duration-300"></div>
-                        <img src="{{ $person->image ? asset('storage/org/' . $person->image) : 'https://placehold.co/200x200/9ca3af/ffffff?text=' . urlencode(strtoupper(substr($person->name, 0, 2))) }}" alt="{{ $person->name }}" class="relative z-10 w-28 h-28 object-cover rounded-full border-4 border-white shadow-md">
+                        <img src="{{ $person->image ? asset('storage/' . $person->image) : 'https://placehold.co/200x200/9ca3af/ffffff?text=' . urlencode(strtoupper(substr($person->name, 0, 2))) }}" alt="{{ $person->name }}" class="relative z-10 w-28 h-28 object-cover rounded-full border-4 border-white shadow-md">
                     </div>
                     <h4 class="text-xl font-bold text-gray-900 mb-1">{{ $person->name }}</h4>
                     <p class="text-pjpm-600 font-semibold mb-3">{{ $person->position }}</p>
@@ -82,7 +82,7 @@
                 <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-md hover:shadow-lg transition-shadow text-center group">
                     <div class="relative w-24 h-24 mx-auto mb-4">
                         <div class="absolute inset-0 bg-gray-100 rounded-full transform group-hover:scale-110 transition-transform duration-300"></div>
-                        <img src="{{ $person->image ? asset('storage/org/' . $person->image) : 'https://placehold.co/200x200/9ca3af/ffffff?text=' . urlencode(strtoupper(substr($person->name, 0, 2))) }}" alt="{{ $person->name }}" class="relative z-10 w-24 h-24 object-cover rounded-full border-4 border-white shadow-sm">
+                        <img src="{{ $person->image ? asset('storage/' . $person->image) : 'https://placehold.co/200x200/9ca3af/ffffff?text=' . urlencode(strtoupper(substr($person->name, 0, 2))) }}" alt="{{ $person->name }}" class="relative z-10 w-24 h-24 object-cover rounded-full border-4 border-white shadow-sm">
                     </div>
                     <h4 class="text-lg font-bold text-gray-900 mb-1">{{ $person->name }}</h4>
                     <p class="text-pjpm-600 font-medium text-sm">{{ $person->position }}</p>
@@ -98,7 +98,7 @@
                 <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-md hover:shadow-lg transition-shadow text-center group">
                     <div class="relative w-24 h-24 mx-auto mb-4">
                         <div class="absolute inset-0 bg-gray-100 rounded-full transform group-hover:scale-110 transition-transform duration-300"></div>
-                        <img src="{{ $person->image ? asset('storage/org/' . $person->image) : 'https://placehold.co/200x200/9ca3af/ffffff?text=' . urlencode(strtoupper(substr($person->name, 0, 2))) }}" alt="{{ $person->name }}" class="relative z-10 w-24 h-24 object-cover rounded-full border-4 border-white shadow-sm">
+                        <img src="{{ $person->image ? asset('storage/' . $person->image) : 'https://placehold.co/200x200/9ca3af/ffffff?text=' . urlencode(strtoupper(substr($person->name, 0, 2))) }}" alt="{{ $person->name }}" class="relative z-10 w-24 h-24 object-cover rounded-full border-4 border-white shadow-sm">
                     </div>
                     <h4 class="text-lg font-bold text-gray-900 mb-1">{{ $person->name }}</h4>
                     <p class="text-pjpm-600 font-medium text-sm">{{ $person->position }}</p>
@@ -114,7 +114,7 @@
                 <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-md hover:shadow-lg transition-shadow text-center group">
                     <div class="relative w-24 h-24 mx-auto mb-4">
                         <div class="absolute inset-0 bg-gray-100 rounded-full transform group-hover:scale-110 transition-transform duration-300"></div>
-                        <img src="{{ $person->image ? asset('storage/org/' . $person->image) : 'https://placehold.co/200x200/9ca3af/ffffff?text=' . urlencode(strtoupper(substr($person->name, 0, 2))) }}" alt="{{ $person->name }}" class="relative z-10 w-24 h-24 object-cover rounded-full border-4 border-white shadow-sm">
+                        <img src="{{ $person->image ? asset('storage/' . $person->image) : 'https://placehold.co/200x200/9ca3af/ffffff?text=' . urlencode(strtoupper(substr($person->name, 0, 2))) }}" alt="{{ $person->name }}" class="relative z-10 w-24 h-24 object-cover rounded-full border-4 border-white shadow-sm">
                     </div>
                     <h4 class="text-lg font-bold text-gray-900 mb-1">{{ $person->name }}</h4>
                     <p class="text-pjpm-600 font-medium text-sm">{{ $person->position }}</p>

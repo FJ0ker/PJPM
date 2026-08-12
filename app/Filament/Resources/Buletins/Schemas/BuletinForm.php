@@ -17,6 +17,8 @@ class BuletinForm
                     ->required(),
                 FileUpload::make('image')
                     ->image()
+                    ->disk('public')
+                    ->directory('buletin')
                     ->required(),
                 TextInput::make('link')
                     ->default(null),

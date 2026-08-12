@@ -15,7 +15,8 @@ class OrganizationPersonInfolist
                 TextEntry::make('name'),
                 TextEntry::make('position'),
                 ImageEntry::make('image')
-                    ->placeholder('-'),
+                    ->placeholder('-')
+                    ->disk('public'), // Ensure it points to the public disk
                 TextEntry::make('tier')
                     ->numeric(),
                 TextEntry::make('sort_order')

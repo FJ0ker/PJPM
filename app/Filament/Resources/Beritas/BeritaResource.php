@@ -24,6 +24,9 @@ class BeritaResource extends Resource
 
     protected static ?string $recordTitleAttribute = 'title';
 
+    protected static ?string $navigationLabel = 'Berita';
+    protected static ?string $pluralModelLabel = 'Senarai Berita';
+    
     public static function form(Schema $schema): Schema
     {
         return BeritaForm::configure($schema);

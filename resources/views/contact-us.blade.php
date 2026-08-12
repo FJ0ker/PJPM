@@ -30,35 +30,48 @@
             </p>
         </div>
 
-        <div class="bg-gray-50 p-8 md:p-10 rounded-3xl border border-gray-100 shadow-sm">
-            <form action="#" method="POST" class="space-y-6">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div>
-                        <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Nama <span class="text-red-500">*</span></label>
-                        <input type="text" id="name" name="name" required placeholder="Nama Penuh" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-pjpm-500 focus:border-pjpm-500 transition-colors">
-                    </div>
-                    <div>
-                        <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Emel <span class="text-red-500">*</span></label>
-                        <input type="email" id="email" name="email" required placeholder="Alamat Emel" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-pjpm-500 focus:border-pjpm-500 transition-colors">
-                    </div>
-                </div>
-                <div>
-                    <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Mesej <span class="text-red-500">*</span></label>
-                    <textarea id="message" name="message" rows="5" required placeholder="Tulis mesej anda di sini..." class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-pjpm-500 focus:border-pjpm-500 transition-colors"></textarea>
-                </div>
+        <!-- Contact Form -->
+        <div class="lg:col-span-2">
+            <div class="bg-white p-8 md:p-10 rounded-2xl border border-gray-100 shadow-xl shadow-gray-200/50">
+                <h3 class="text-2xl font-bold text-gray-900 mb-2">Hantar Mesej</h3>
+                <p class="text-gray-500 mb-8">Sila isikan borang di bawah untuk sebarang pertanyaan. Kami akan membalas emel anda secepat mungkin.</p>
                 
-                <!-- Anti-spam hidden field -->
-                <div class="hidden">
-                    <label>If you are a human seeing this field, please leave it empty.</label>
-                    <input type="text" name="bot_catcher">
-                </div>
-                
-                <div class="text-center pt-4">
-                    <button type="submit" class="inline-flex items-center justify-center px-8 py-3.5 text-base font-bold text-white bg-pjpm-600 rounded-full hover:bg-pjpm-700 transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5">
-                        Hantar Mesej
-                    </button>
-                </div>
-            </form>
+                <form action="mailto:dentherapistmsia@gmail.com" method="GET" enctype="text/plain" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Nama <span class="text-red-500">*</span></label>
+                            <input type="text" id="name" name="Nama" required placeholder="Nama Penuh" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-pjpm-500 focus:border-pjpm-500 transition-colors bg-gray-50 hover:bg-white focus:bg-white">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Emel <span class="text-red-500">*</span></label>
+                            <!-- Note: The email field won't automatically populate the 'From' address in a mailto link due to security reasons in modern browsers, but we keep it to structure the body -->
+                            <input type="email" id="email" name="Emel_Pengirim" required placeholder="Alamat Emel" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-pjpm-500 focus:border-pjpm-500 transition-colors bg-gray-50 hover:bg-white focus:bg-white">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="subject" class="block text-sm font-medium text-gray-700 mb-2">Perkara <span class="text-red-500">*</span></label>
+                        <input type="text" id="subject" name="subject" required placeholder="Perkara mesej anda" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-pjpm-500 focus:border-pjpm-500 transition-colors bg-gray-50 hover:bg-white focus:bg-white">
+                    </div>
+
+                    <div>
+                        <label for="body" class="block text-sm font-medium text-gray-700 mb-2">Mesej <span class="text-red-500">*</span></label>
+                        <textarea id="body" name="body" rows="6" required placeholder="Tulis mesej anda di sini..." class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-pjpm-500 focus:border-pjpm-500 transition-colors bg-gray-50 hover:bg-white focus:bg-white"></textarea>
+                    </div>
+                    
+                    <!-- Anti-spam hidden field -->
+                    <div class="hidden">
+                        <label>If you are a human seeing this field, please leave it empty.</label>
+                        <input type="text" name="bot_catcher">
+                    </div>
+                    
+                    <div class="pt-2">
+                        <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 text-base font-bold text-white bg-pjpm-600 rounded-xl hover:bg-pjpm-700 transition-all duration-300 shadow-lg shadow-pjpm-600/30 hover:shadow-xl hover:shadow-pjpm-600/40 hover:-translate-y-0.5">
+                            <i class="fas fa-paper-plane mr-2"></i> Hantar Mesej
+                        </button>
+                    </div>
+                </form>
+            </div>
         </div>
 
     </div>

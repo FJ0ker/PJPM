@@ -24,6 +24,9 @@ class BuletinResource extends Resource
 
     protected static ?string $recordTitleAttribute = 'name';
 
+    protected static ?string $navigationLabel = 'Buletin';
+    protected static ?string $pluralModelLabel = 'Senarai Buletin';
+
     public static function form(Schema $schema): Schema
     {
         return BuletinForm::configure($schema);

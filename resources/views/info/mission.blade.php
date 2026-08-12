@@ -55,23 +55,23 @@
             <ul class="space-y-6">
                 <li class="flex items-start">
                     <span class="flex-shrink-0 w-8 h-8 bg-pjpm-100 text-pjpm-600 rounded-full flex items-center justify-center font-bold text-sm mr-4 mt-0.5">1</span>
-                    <p class="text-lg text-gray-700 leading-relaxed">Menjadi penggerak, mengerat dan mengukuhkan hubungan muhibah, kebajikan, kerjasama, persefahaman dan kesejahteraan sesama ahli.</p>
+                    <p class="text-lg text-gray-700 leading-relaxed text-justify">Menjadi penggerak, mengerat dan mengukuhkan hubungan muhibah, kebajikan, kerjasama, persefahaman dan kesejahteraan sesama ahli.</p>
                 </li>
                 <li class="flex items-start">
                     <span class="flex-shrink-0 w-8 h-8 bg-pjpm-100 text-pjpm-600 rounded-full flex items-center justify-center font-bold text-sm mr-4 mt-0.5">2</span>
-                    <p class="text-lg text-gray-700 leading-relaxed">Memperkasa dan memartabatkan profesionalisme ahli dalam bidang Kesihatan pergigian.</p>
+                    <p class="text-lg text-gray-700 leading-relaxed text-justify">Memperkasa dan memartabatkan profesionalisme ahli dalam bidang Kesihatan pergigian.</p>
                 </li>
                 <li class="flex items-start">
                     <span class="flex-shrink-0 w-8 h-8 bg-pjpm-100 text-pjpm-600 rounded-full flex items-center justify-center font-bold text-sm mr-4 mt-0.5">3</span>
-                    <p class="text-lg text-gray-700 leading-relaxed">Memajukan kepentingan ahli-ahlinya dalam hal kebajikan kemasyarakatan dan pengetahuan.</p>
+                    <p class="text-lg text-gray-700 leading-relaxed text-justify">Memajukan kepentingan ahli-ahlinya dalam hal kebajikan kemasyarakatan dan pengetahuan.</p>
                 </li>
                 <li class="flex items-start">
                     <span class="flex-shrink-0 w-8 h-8 bg-pjpm-100 text-pjpm-600 rounded-full flex items-center justify-center font-bold text-sm mr-4 mt-0.5">4</span>
-                    <p class="text-lg text-gray-700 leading-relaxed">Menganjurkan persidangan, latihan, kursus, dialog, seminar dan sebagainya untuk kebajikan ahli-ahli.</p>
+                    <p class="text-lg text-gray-700 leading-relaxed text-justify">Menganjurkan persidangan, latihan, kursus, dialog, seminar dan sebagainya untuk kebajikan ahli-ahli.</p>
                 </li>
                 <li class="flex items-start">
                     <span class="flex-shrink-0 w-8 h-8 bg-pjpm-100 text-pjpm-600 rounded-full flex items-center justify-center font-bold text-sm mr-4 mt-0.5">5</span>
-                    <p class="text-lg text-gray-700 leading-relaxed">Menanam dan menerap nilai-nilai murni kepimpinan kepada ahli-ahli agar lebih efisien dan berdaya saing berlandaskan penyatupaduan.</p>
+                    <p class="text-lg text-gray-700 leading-relaxed text-justify">Menanam dan menerap nilai-nilai murni kepimpinan kepada ahli-ahli agar lebih efisien dan berdaya saing berlandaskan penyatupaduan.</p>
                 </li>
             </ul>
         </div>

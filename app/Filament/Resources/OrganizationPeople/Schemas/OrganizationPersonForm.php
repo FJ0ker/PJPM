@@ -17,7 +17,9 @@ class OrganizationPersonForm
                 TextInput::make('position')
                     ->required(),
                 FileUpload::make('image')
-                    ->image(),
+                    ->image()
+                    ->disk('public')
+                    ->directory('org'),
                 TextInput::make('tier')
                     ->required()
                     ->numeric()
