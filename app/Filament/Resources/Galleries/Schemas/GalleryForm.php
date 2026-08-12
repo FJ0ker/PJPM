@@ -27,7 +27,11 @@ class GalleryForm
                     ->disk('public')
                     ->directory('gallery/temp') // <-- Let Filament store them here safely first
                     ->formatStateUsing(fn ($state) => $state)
-                    ->helperText('Muat naik dan susun imej mengikut urutan. Imej akan disimpan'),
+                    ->minFiles(3) // Restricts the minimum uploads to exactly 3
+                    ->maxFiles(3) // Restricts the maximum uploads to exactly 3
+                    ->required()
+                    ->panelLayout('grid')
+                    ->helperText('Anda MESTI memuat naik tepat 3 gambar. / You MUST upload exactly 3 images.'),
                 Textarea::make('description')
                     ->default(null)
                     ->columnSpanFull(),
