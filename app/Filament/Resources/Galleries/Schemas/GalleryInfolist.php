@@ -13,12 +13,15 @@ class GalleryInfolist
     {
         return $schema
             ->components([
-                TextEntry::make('title'),
+                TextEntry::make('title')
+                    ->columnSpanFull(),
                 TextEntry::make('link')
-                    ->placeholder('-'),
+                    ->placeholder('-')
+                    ->columnSpanFull(),
                 TextEntry::make('date')
                     ->date()
-                    ->placeholder('-'),
+                    ->placeholder('-')
+                    ->columnSpanFull(),
                 ImageEntry::make('images')
                     ->label('Galeri Gambar')
                     ->getStateUsing(function ($record) {

@@ -11,19 +11,6 @@
         </svg>
     </div>
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <nav class="flex text-sm text-pjpm-200 mb-6" aria-label="Breadcrumb">
-            <ol class="inline-flex items-center space-x-1 md:space-x-3">
-                <li class="inline-flex items-center">
-                    <a href="{{ url('/') }}" class="hover:text-white transition-colors">Laman Utama</a>
-                </li>
-                <li>
-                    <div class="flex items-center">
-                        <svg class="w-4 h-4 mx-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path></svg>
-                        <a href="{{ url('berita-terkini') }}" class="hover:text-white transition-colors">Berita Terkini</a>
-                    </div>
-                </li>
-            </ol>
-        </nav>
         <h1 class="text-3xl md:text-4xl font-bold text-white tracking-tight leading-tight mb-4">
             {{ $berita->title }}
         </h1>

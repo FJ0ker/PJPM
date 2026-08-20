@@ -53,4 +53,10 @@ class BasicController extends Controller
 
         return view('gallery', compact('galleries'));
     }
+
+    public function galleryDetail($id)
+    {
+        $gallery = \App\Models\Gallery::findOrFail($id);
+        return view('gallery-detail', compact('gallery'));
+    }
 }

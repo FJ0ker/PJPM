@@ -63,6 +63,19 @@ return [
             ]) : [],
         ],
 
+        'master_db' => [
+            'driver' => 'mysql',
+            'host' => env('MASTER_DB_HOST', '127.0.0.1'),
+            'port' => env('MASTER_DB_PORT', '3306'),
+            'database' => env('MASTER_DB_DATABASE', 'master'), 
+            'username' => env('MASTER_DB_USERNAME', 'root'),      
+            'password' => env('MASTER_DB_PASSWORD', ''),          
+            'charset' => 'utf8mb4',
+            'collation' => 'utf8mb4_unicode_ci',
+            'prefix' => '',
+            'strict' => true,
+        ],
+
         'mariadb' => [
             'driver' => 'mariadb',
             'url' => env('DB_URL'),

@@ -12,12 +12,15 @@ class BuletinInfolist
     {
         return $schema
             ->components([
-                TextEntry::make('name'),
+                TextEntry::make('name')
+                    ->columnSpanFull(),
                 ImageEntry::make('image')
                     ->placeholder('-')
-                    ->disk('public'),
+                    ->disk('public')
+                    ->columnSpanFull(),
                 TextEntry::make('link')
-                    ->placeholder('-'),
+                    ->placeholder('-')
+                    ->columnSpanFull(),
                 TextEntry::make('date_created')
                     ->dateTime(),
                 TextEntry::make('date_updated')

@@ -13,13 +13,16 @@ class OrganizationPersonForm
         return $schema
             ->components([
                 TextInput::make('name')
-                    ->required(),
+                    ->required()
+                    ->columnSpanFull(),
                 TextInput::make('position')
-                    ->required(),
+                    ->required()
+                    ->columnSpanFull(),
                 FileUpload::make('image')
                     ->image()
                     ->disk('public')
-                    ->directory('org'),
+                    ->directory('org')
+                    ->columnSpanFull(),
                 TextInput::make('tier')
                     ->required()
                     ->numeric()

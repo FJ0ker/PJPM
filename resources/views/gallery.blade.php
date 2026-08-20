@@ -12,7 +12,7 @@
     </div>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
         <span class="text-pjpm-200 font-semibold tracking-wider text-white uppercase text-sm mb-2 block">Media</span>
-        <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">Galeri Keahlian</h1>
+        <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">Galeri</h1>
     </div>
 </div>
 
@@ -62,8 +62,7 @@
             @forelse($galleries as $gallery)
                 
                 {{-- Change wrapper from div to 'a' tag to make it clickable --}}
-                <a href="{{ !empty($gallery->link) ? $gallery->link : '#' }}" 
-                   {{ !empty($gallery->link) ? 'target="_blank" rel="noopener noreferrer"' : '' }} 
+                <a href="{{ route('gallery.detail', $gallery->id) }}" 
                    class="group cursor-pointer flex flex-col h-full bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden border border-gray-100 {{ empty($gallery->link) ? 'cursor-default' : '' }}">
                     
                     <!-- Facebook-style Image Grid (Same Thumbnail Space) -->

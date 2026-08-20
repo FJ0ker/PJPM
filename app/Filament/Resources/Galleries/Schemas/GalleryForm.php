@@ -15,10 +15,13 @@ class GalleryForm
         return $schema
             ->components([
                 TextInput::make('title')
-                    ->required(),
+                    ->required()
+                    ->columnSpanFull(),
                 TextInput::make('link')
-                    ->default(null),
-                DatePicker::make('date'),
+                    ->default(null)
+                    ->columnSpanFull(),
+                DatePicker::make('date')
+                    ->columnSpanFull(),
                 FileUpload::make('images')
                     ->label('Galeri Imej (Boleh Disusun)')
                     ->multiple()

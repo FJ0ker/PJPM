@@ -12,11 +12,14 @@ class OrganizationPersonInfolist
     {
         return $schema
             ->components([
-                TextEntry::make('name'),
-                TextEntry::make('position'),
+                TextEntry::make('name')
+                    ->columnSpanFull(),
+                TextEntry::make('position')
+                    ->columnSpanFull(),
                 ImageEntry::make('image')
                     ->placeholder('-')
-                    ->disk('public'), // Ensure it points to the public disk
+                    ->disk('public') // Ensure it points to the public disk
+                    ->columnSpanFull(),
                 TextEntry::make('tier')
                     ->numeric(),
                 TextEntry::make('sort_order')

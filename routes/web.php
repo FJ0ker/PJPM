@@ -38,6 +38,7 @@ Route::get('/', [BasicController::class, 'homepage']);
 
 // Gallery
 Route::get('/galeri', [BasicController::class, 'galleries']);
+Route::get('/galeri/{id}', [\App\Http\Controllers\BasicController::class, 'galleryDetail'])->name('gallery.detail');
 
 // Contact Us
 Route::get('/hubungi-kami', function () { return view('contact-us'); });

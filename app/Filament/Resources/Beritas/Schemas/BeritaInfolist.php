@@ -13,10 +13,12 @@ class BeritaInfolist
     {
         return $schema
             ->components([
-                TextEntry::make('title'),
+                TextEntry::make('title')
+                    ->columnSpanFull(),
                 ImageEntry::make('thumbnail')
                     ->placeholder('-')
-                    ->disk('public'), // Ensure it points to the public disk
+                    ->disk('public') // Ensure it points to the public disk
+                    ->columnSpanFull(),
                 ImageEntry::make('images')
                     ->label('Galeri Gambar')
                     ->getStateUsing(function ($record) {

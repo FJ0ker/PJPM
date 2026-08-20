@@ -14,14 +14,17 @@ class BuletinForm
         return $schema
             ->components([
                 TextInput::make('name')
-                    ->required(),
+                    ->required()
+                    ->columnSpanFull(),
                 FileUpload::make('image')
                     ->image()
                     ->disk('public')
                     ->directory('buletin')
-                    ->required(),
+                    ->required()
+                    ->columnSpanFull(),
                 TextInput::make('link')
-                    ->default(null),
+                    ->default(null)
+                    ->columnSpanFull(),
                 DateTimePicker::make('date_created')
                     ->required(),
                 DateTimePicker::make('date_updated')
